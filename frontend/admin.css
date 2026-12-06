@@ -1,0 +1,240 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #172554;
+}
+
+/* Header */
+header {
+    background-color: #172554;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    background-color: #2563eb;
+    padding: 10px 18px;
+    border-radius: 6px;
+}
+
+/* Main Content */
+main {
+    padding: 50px 8%;
+}
+
+/* Dashboard Heading */
+.dashboard-heading {
+    margin-bottom: 35px;
+}
+
+.dashboard-heading p:first-child {
+    color: #2563eb;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.dashboard-heading h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+/* Statistics */
+.dashboard-stats {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.stat-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    flex: 1;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.stat-card h3 {
+    font-size: 16px;
+    color: #64748b;
+    margin-bottom: 15px;
+}
+
+.stat-card p {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* Registration Table */
+.table-section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    overflow-x: auto;
+}
+
+.table-section h2 {
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+th {
+    background-color: #f1f5f9;
+    color: #172554;
+}
+
+td {
+    color: #475569;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    main {
+        padding: 30px 5%;
+    }
+
+    .dashboard-stats {
+        flex-direction: column;
+    }
+
+    header {
+        padding: 20px 5%;
+    }
+}
+
+/* CREATE EVENT SECTION */
+.create-event-section {
+    background: white;
+    padding: 30px;
+    margin: 30px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.create-event-section h2 {
+    color: #172554;
+    margin-bottom: 20px;
+}
+
+#create-event-form {
+    max-width: 600px;
+}
+
+#create-event-form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+#create-event-form input,
+#create-event-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+#create-event-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+#create-event-form button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #172554;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#create-event-form button:hover {
+    background: #2563eb;
+}
+
+#event-message {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* MANAGE EVENTS SECTION */
+.manage-events-section {
+    background: white;
+    padding: 30px;
+    margin: 30px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.manage-events-section h2 {
+    color: #172554;
+    margin-bottom: 20px;
+}
+
+.admin-event-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.admin-event-card h3 {
+    color: #172554;
+    margin-bottom: 8px;
+}
+
+.delete-event-button {
+    background: #dc2626;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.delete-event-button:hover {
+    background: #991b1b;
+}
+
+@media (max-width: 600px) {
+    .admin-event-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
