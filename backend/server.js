@@ -14,6 +14,9 @@ const app = express();
 
 app.use(express.json());
 
+// Trust Render's proxy for secure HTTPS sessions
+app.set("trust proxy", 1);
+
 // Admin session configuration
 app.use(session({
     secret: process.env.SESSION_SECRET,
@@ -21,6 +24,7 @@ app.use(session({
     saveUninitialized: false,
     cookie: {
         httpOnly: true,
+        secure: process.env.NODE_ENV === "production",
         maxAge: 60 * 60 * 1000
     }
 }));
@@ -89,8 +93,11 @@ mongoose.connect(process.env.MONGO_URI)
 
     console.log("MongoDB Atlas Connected Successfully!");
 
-    app.listen(3000, () => {
-        console.log("Server running on port 3000");
+    // Use Render's assigned port or 3000 locally
+    const PORT = process.env.PORT || 3000;
+
+    app.listen(PORT, () => {
+        console.log(`Server running on port ${PORT}`);
     });
 
 })
